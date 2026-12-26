@@ -43,8 +43,8 @@ scripts, AI agents, Story Machine) generate music over a simple REST API.
   1. `POST /api/music/generate` → get a `task_id` immediately (HTTP `202`).
   2. `GET /api/status/{task_id}` repeatedly until `status` is `completed` or `failed`.
   3. On `completed`, download the files from the returned `results` URLs.
-- **Each request = one prompt = one task** that produces **2 takes** (Flow Music
-  returns 2 songs per prompt), so `results` usually has 2 audio URLs.
+- **Each request = one prompt = one task** that produces **1 or 2 takes** (Flow Music
+  decides per prompt), so always loop over `results` instead of expecting 2 audio URLs.
 - **Webhook tasks only.** The API key sees and stops only tasks created through the
   webhook; songs queued from the app's Create tab are never visible here. A webhook task
   runs right away even if the user paused the app's own queue (only that task runs).
@@ -98,7 +98,7 @@ Content-Type: application/json
 ```json
 {
   "prompt": "calm ambient piano, instrumental, slow tempo",
-  "model": "Lyria 3.5",
+  "model": "Lyria 4",
   "ghostwriter": "standard",
   "producer": "standard",
   "task": "n8n batch"
@@ -165,7 +165,7 @@ Download them directly (no API key needed for `/api/files/`). The file format
 | Field | Type | Required | Default | Notes |
 |-------|------|----------|---------|-------|
 | `prompt` | string | ✅ | - | Up to 5000 chars |
-| `model` | string | ❌ | app default | e.g. `"Lyria 3.5"`, `"Lyria 3 Pro"` |
+| `model` | string | ❌ | app default | e.g. `"Lyria 4"`, `"Lyria 3.5"` |
 | `ghostwriter` | string | ❌ | `"standard"` | `"standard"` or `"pro"` |
 | `producer` | string | ❌ | `"standard"` | `"standard"` or `"tiny"` (fast) |
 | `timeoutSec` | number | ❌ | app default | Per-phase timeout in seconds |

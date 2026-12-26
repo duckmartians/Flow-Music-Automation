@@ -87,7 +87,7 @@ The app **updates itself**: the version badge in the title bar checks GitHub Rel
 ## First run
 
 1. **Add your Flow Music accounts** on the **Accounts** tab: click **Sign in with browser**, sign in to Google in the Chrome window that opens, and the app captures the session itself (nothing to paste). Repeat for each account. If you use proxies, paste one in the box next to the button first.
-2. **Enter prompts** on the **Create** tab: one prompt per line, or **Import file** from TXT / CSV / Excel. Each prompt makes **2 tracks**.
+2. **Enter prompts** on the **Create** tab: one prompt per line, or **Import file** from TXT / CSV / Excel. Each prompt makes **1-2 tracks**.
 3. **Choose the model and how to save**: model, lyrics, production, threads, save mode, task name, save folder.
 4. Click **Run now**. To line up several batches, click **Add to queue** for each one and then **Run now**: the tasks run one after another.
 5. Finished songs appear in the list right away: click ▶ to listen, or the folder icon to show the file in Explorer / Finder.
@@ -100,7 +100,7 @@ The app **updates itself**: the version badge in the title bar checks GitHub Rel
 - **Task queue** (like G-Labs Studio): every batch you add is a task that keeps the model, settings and save folder it was added with. Rename, reorder, change the folder or remove tasks in the **Queue** window.
 - **Parallel across accounts**: set total threads (1-20) and threads per account (1-12). When an account runs out of credits, is rate-limited or its session expires, the app moves the song to another account.
 - **Stop without losing credits**: **Stop** puts songs in progress back in the queue; **Run now** picks each one up where it was instead of generating it again. Close the app and the queue is still there when you reopen it.
-- **Lyria models**: Lyria 3.5 / Lyria 3 Pro, Standard / Pro lyrics, Standard / Fast production.
+- **Lyria models**: Lyria 4 / Lyria 3.5, Standard / Pro lyrics, Standard / Fast production.
 - **Formats**: **M4A** (the original, small), **MP3** 128-320 kbps (encoded on your computer from the original WAV), **WAV** (lossless). Cover art is saved alongside.
 - **Easy-to-find files**: one folder per task (named by date, time and task name) or everything in one folder; files are numbered `1-1`, `1-2`, `2-1`… in prompt order.
 - **Follow the results**: Compact / Detailed views, Active / Done / Failed filters, search by prompt or title, listen inside the app, retry every failed song with one button. Lists of thousands of songs stay smooth.
@@ -121,7 +121,7 @@ Prompts and settings on the left, results grouped by task on the right. The bar 
 
 | Field | Meaning |
 |---|---|
-| **Model** | Lyria 3.5 or Lyria 3 Pro |
+| **Model** | Lyria 4 or Lyria 3.5 |
 | **Lyrics** | Standard, or Pro (better lyrics, slower) |
 | **Production** | Standard, or Fast (finishes sooner) |
 | **Total threads** | Songs created at the same time across all accounts (1-20) |
@@ -162,7 +162,7 @@ Turn the app into a local automation server. The tab has three blocks, the same 
 - **API Key**: send it as the `X-API-Key` header. **Generate** makes a new key (the old one stops working at once), **Copy** copies it.
 - **Result storage**: webhook songs are saved in their own folder (`<save folder>/music`), with disk usage, auto-delete for files older than 1 / 3 / 7 / 14 / 30 days and a **Clean up** button that only touches that subfolder.
 
-POST a prompt to `/api/music/generate`, poll `/api/status/<task_id>` until it is `completed`, then download the 2 takes from the returned links. The **Quick Start Guide** block has an **Open the webhook documentation** button for AI agents; the full schema is in [`WEBHOOK_INTEGRATION.en.md`](WEBHOOK_INTEGRATION.en.md) ([Tiếng Việt](WEBHOOK_INTEGRATION.vi.md)).
+POST a prompt to `/api/music/generate`, poll `/api/status/<task_id>` until it is `completed`, then download the takes from the returned links. The **Quick Start Guide** block has an **Open the webhook documentation** button for AI agents; the full schema is in [`WEBHOOK_INTEGRATION.en.md`](WEBHOOK_INTEGRATION.en.md) ([Tiếng Việt](WEBHOOK_INTEGRATION.vi.md)).
 
 ### ⚙️ Settings
 

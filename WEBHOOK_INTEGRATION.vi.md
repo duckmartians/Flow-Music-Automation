@@ -37,8 +37,8 @@ một REST API đơn giản.
   1. `POST /api/music/generate` → nhận ngay `task_id` (HTTP `202`).
   2. `GET /api/status/{task_id}` lặp lại tới khi `completed` hoặc `failed`.
   3. Khi `completed`, tải file từ các URL trong `results`.
-- **Một request = một prompt = một task** cho ra **2 bản** (Flow Music trả 2 bài
-  mỗi prompt), nên `results` thường có 2 link nhạc.
+- **Một request = một prompt = một task** cho ra **1 hoặc 2 bản** (Flow Music
+  tự quyết theo từng prompt), nên hãy duyệt hết `results`, đừng mặc định có đủ 2 link nhạc.
 - **Chỉ task của webhook.** Khoá API chỉ thấy và dừng được task tạo qua webhook; bài xếp
   từ tab Tạo nhạc của app không hiện ở đây. Task webhook chạy ngay cả khi người dùng đang
   tạm dừng hàng chờ của app (chỉ chạy đúng task đó).
@@ -90,7 +90,7 @@ Content-Type: application/json
 ```json
 {
   "prompt": "calm ambient piano, instrumental, slow tempo",
-  "model": "Lyria 3.5",
+  "model": "Lyria 4",
   "ghostwriter": "standard",
   "producer": "standard",
   "task": "n8n batch"
@@ -133,7 +133,7 @@ Cài đặt → định dạng tải của app.
 | Trường | Kiểu | Bắt buộc | Mặc định | Ghi chú |
 |--------|------|----------|----------|---------|
 | `prompt` | string | ✅ | - | Tối đa 5000 ký tự |
-| `model` | string | ❌ | mặc định app | vd `"Lyria 3.5"`, `"Lyria 3 Pro"` |
+| `model` | string | ❌ | mặc định app | vd `"Lyria 4"`, `"Lyria 3.5"` |
 | `ghostwriter` | string | ❌ | `"standard"` | `"standard"` hoặc `"pro"` |
 | `producer` | string | ❌ | `"standard"` | `"standard"` hoặc `"tiny"` (nhanh) |
 | `timeoutSec` | number | ❌ | mặc định app | Timeout mỗi giai đoạn (giây) |

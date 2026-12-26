@@ -87,7 +87,7 @@ App **tự cập nhật**: viên phiên bản trên thanh tiêu đề kiểm tra
 ## Lần chạy đầu tiên
 
 1. **Thêm tài khoản Flow Music** ở thẻ **Tài khoản**: bấm **Đăng nhập bằng trình duyệt**, đăng nhập Google trong cửa sổ Chrome vừa mở, app tự lấy phiên (không phải dán gì). Lặp lại cho mỗi tài khoản. Có proxy thì dán vào ô bên cạnh trước khi bấm.
-2. **Nhập prompt** ở thẻ **Tạo nhạc**: mỗi dòng một prompt, hoặc **Nhập tệp** TXT / CSV / Excel. Mỗi prompt ra **2 bản nhạc**.
+2. **Nhập prompt** ở thẻ **Tạo nhạc**: mỗi dòng một prompt, hoặc **Nhập tệp** TXT / CSV / Excel. Mỗi prompt ra **1-2 bản nhạc**.
 3. **Chọn model và cách lưu**: model, viết lời, sản xuất, số luồng, chế độ lưu, tên task, thư mục lưu.
 4. Bấm **Chạy ngay**. Muốn xếp nhiều đợt thì bấm **Thêm vào hàng chờ** cho từng đợt rồi mới **Chạy ngay**: các task chạy lần lượt.
 5. Bài xong hiện ngay trong danh sách: bấm ▶ để nghe thử, biểu tượng thư mục để mở file trong Explorer / Finder.
@@ -100,7 +100,7 @@ App **tự cập nhật**: viên phiên bản trên thanh tiêu đề kiểm tra
 - **Hàng chờ theo task** (như G-Labs Studio): mỗi lần thêm là một task, giữ nguyên model, cài đặt và nơi lưu lúc thêm. Đổi tên, đổi thứ tự, đổi thư mục lưu, xoá task trong **Quản lý hàng chờ**.
 - **Chạy song song trên nhiều tài khoản**: đặt tổng số luồng (1-20) và số luồng mỗi tài khoản (1-12). Tài khoản hết credit, bị giới hạn hay hết phiên thì app tự chuyển sang tài khoản khác.
 - **Dừng không mất credit**: **Dừng** đưa bài đang tạo về hàng chờ; bấm **Chạy ngay** lại thì app nối tiếp đúng bài đã gửi, không tạo lại từ đầu. Đóng app, mở lại hàng chờ vẫn còn.
-- **Model Lyria**: Lyria 3.5 / Lyria 3 Pro, viết lời Chuẩn / Pro, sản xuất Chuẩn / Nhanh.
+- **Model Lyria**: Lyria 4 / Lyria 3.5, viết lời Chuẩn / Pro, sản xuất Chuẩn / Nhanh.
 - **Định dạng**: **M4A** (bản gốc, nhẹ), **MP3** 128-320 kbps (mã hoá ngay trên máy từ bản WAV gốc), **WAV** (không nén). Ảnh bìa lưu kèm.
 - **File dễ tìm**: thư mục riêng cho mỗi task (đặt theo ngày giờ + tên task) hoặc lưu chung một thư mục; file đánh số `1-1`, `1-2`, `2-1`… theo thứ tự prompt.
 - **Theo dõi kết quả**: kiểu Gọn / Chi tiết, lọc Đang chạy / Xong / Lỗi, tìm theo prompt hay tên bài, nghe thử ngay trong app, thử lại bài lỗi bằng một nút. Danh sách hàng nghìn bài vẫn mượt.
@@ -121,7 +121,7 @@ Cột trái là prompt và cài đặt, cột phải là kết quả chia theo t
 
 | Ô | Ý nghĩa |
 |---|---|
-| **Model** | Lyria 3.5 hoặc Lyria 3 Pro |
+| **Model** | Lyria 4 hoặc Lyria 3.5 |
 | **Viết lời** | Chuẩn, hoặc Pro (viết kỹ hơn nhưng chậm hơn) |
 | **Sản xuất** | Chuẩn, hoặc Nhanh (ra bài sớm hơn) |
 | **Tổng luồng** | Số bài chạy cùng lúc trên toàn bộ tài khoản (1-20) |
@@ -162,7 +162,7 @@ Biến app thành máy chủ tự động hoá cục bộ. Tab có ba khối gi�
 - **Khóa API**: gửi kèm header `X-API-Key`. **Tạo** đổi khoá mới (khoá cũ hết tác dụng ngay), **Sao chép** để chép khoá.
 - **Lưu trữ kết quả**: nhạc tạo qua webhook lưu ở thư mục riêng (`<thư mục lưu>/music`), có dung lượng đang dùng, tự xoá file cũ hơn 1 / 3 / 7 / 14 / 30 ngày và nút **Dọn dẹp** chỉ đụng tới thư mục con đó.
 
-Gửi POST một prompt tới `/api/music/generate`, hỏi `/api/status/<task_id>` tới khi `completed`, rồi tải 2 bản từ các link trả về. Khối **Hướng dẫn sử dụng** có nút **Mở tài liệu webhook** để gửi cho AI agent; lược đồ đầy đủ ở [`WEBHOOK_INTEGRATION.vi.md`](WEBHOOK_INTEGRATION.vi.md) ([English](WEBHOOK_INTEGRATION.en.md)).
+Gửi POST một prompt tới `/api/music/generate`, hỏi `/api/status/<task_id>` tới khi `completed`, rồi tải các bản từ các link trả về. Khối **Hướng dẫn sử dụng** có nút **Mở tài liệu webhook** để gửi cho AI agent; lược đồ đầy đủ ở [`WEBHOOK_INTEGRATION.vi.md`](WEBHOOK_INTEGRATION.vi.md) ([English](WEBHOOK_INTEGRATION.en.md)).
 
 ### ⚙️ Cài đặt
 
