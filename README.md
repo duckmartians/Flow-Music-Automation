@@ -68,7 +68,7 @@ Besides the app, you need:
 
 ### Step 3 - Sign in &amp; get a plan
 
-**Creating music needs an active Flow Music Automation plan. There is no free tier.** Open the app and sign in with Google. Without a plan you can still look around and set everything up (accounts, prompts, settings, Webhook API); the purchase screen opens when you press **Run now** / **Add to queue**, or from the **Get a plan** button in the title bar. The plan is separate from the G-Labs Studio plans, is time-based and never auto-renews:
+**Creating music needs an active Flow Music Automation plan. There is no free tier.** Open the app and sign in with Google. Without a plan you can still look around and set everything up (accounts, prompts, settings, MCP & REST API); the purchase screen opens when you press **Run now** / **Add to queue**, or from the **Get a plan** button in the title bar. The plan is separate from the G-Labs Studio plans, is time-based and never auto-renews:
 
 | Duration | Bank QR (VietQR) | PayPal / USDT |
 |---|---|---|
@@ -106,7 +106,7 @@ The app **updates itself**: the version badge in the title bar checks GitHub Rel
 - **Follow the results**: Compact / Detailed views, Active / Done / Failed filters, search by prompt or title, listen inside the app, retry every failed song with one button. Lists of thousands of songs stay smooth.
 - **Know when it's done**: a system notification (plus a flashing taskbar button on Windows) when the whole queue finishes.
 - **Account manager**: credits, tier, per-account proxy, on/off switch, sign in again when a session expires, open the account's Chrome profile. Emails are partly hidden (click the eye to show them).
-- **Webhook API**: a local REST server with its own port and API key, so n8n, Make.com, your own scripts or an AI agent can queue songs and download the results. Full reference: [`WEBHOOK_INTEGRATION.en.md`](WEBHOOK_INTEGRATION.en.md).
+- **MCP & REST API**: a local server with its own port and key. AI agents such as Claude Code, Codex and Cursor create music through MCP; n8n, Make.com and your own scripts use the REST API. Full reference: [`WEBHOOK_INTEGRATION.en.md`](WEBHOOK_INTEGRATION.en.md).
 - **6 languages**: English · Tiếng Việt · 简体中文 · Español · Русский · العربية (right-to-left); light and dark themes.
 
 ---
@@ -152,17 +152,18 @@ Your Flow Music accounts with credits, tier, proxy and last refresh. Opening the
 
 Proxies can be `host:port`, `user:pass@host:port`, `host:port:user:pass` or `http://` / `socks5://…`.
 
-### 🌐 Webhook API
+### 🌐 MCP & REST API
 
-![Webhook API](docs/screenshots/09-webhook.png)
-
-Turn the app into a local automation server. The tab has three blocks, the same as G-Labs Studio:
+Let AI agents and other programs create music with the app. Both ways in use the same port and key:
 
 - **Server Control**: IP (`127.0.0.1` = this computer only, `0.0.0.0` or a LAN IP = other machines on your network), port (default `8799`), URL with a copy button, **Start Server** / **Stop Server**, and **Auto-start server when app launches**.
-- **API Key**: send it as the `X-API-Key` header. **Generate** makes a new key (the old one stops working at once), **Copy** copies it.
-- **Result storage**: webhook songs are saved in their own folder (`<save folder>/music`), with disk usage, auto-delete for files older than 1 / 3 / 7 / 14 / 30 days and a **Clean up** button that only touches that subfolder.
+- **API Key**: **Generate** makes a new key (the old one stops working at once), **Copy** copies it.
+- **MCP**: choose Claude Code, Codex, Cursor, Claude Desktop or another agent, copy the sentence and paste it into the agent. It sets itself up, then you just describe the song you want.
+- **REST API**: ready-made examples for an AI agent, cURL, Python and n8n / Make. Besides creating songs, it can upload audio or image references, extend, remix, redo a part, trim, split into stems and make videos.
+- **Result storage**: these songs are saved in their own folder (`<save folder>/music`), with disk usage, auto-delete for files older than 1 / 3 / 7 / 14 / 30 days and a **Clean up** button that only touches that subfolder.
+- **Request log**: every call with its result.
 
-POST a prompt to `/api/music/generate`, poll `/api/status/<task_id>` until it is `completed`, then download the takes from the returned links. The **Quick Start Guide** block has an **Open the webhook documentation** button for AI agents; the full schema is in [`WEBHOOK_INTEGRATION.en.md`](WEBHOOK_INTEGRATION.en.md) ([Tiếng Việt](WEBHOOK_INTEGRATION.vi.md)).
+Full reference: [`WEBHOOK_INTEGRATION.en.md`](WEBHOOK_INTEGRATION.en.md) ([Tiếng Việt](WEBHOOK_INTEGRATION.vi.md)).
 
 ### ⚙️ Settings
 
@@ -193,7 +194,7 @@ Below that is your licence: account, customer ID and expiry date.
 | What | Windows | macOS |
 |---|---|---|
 | Songs (change it in Settings or on the Create tab) | `%USERPROFILE%\Music\Flow Music Automation` | `~/Music/Flow Music Automation` |
-| Webhook API results (change it on the Webhook API tab) | `%USERPROFILE%\Music\Flow Music Automation\webhook\music` | `~/Music/Flow Music Automation/webhook/music` |
+| MCP & REST API results (change it on the MCP & REST API page) | `%USERPROFILE%\Music\Flow Music Automation\webhook\music` | `~/Music/Flow Music Automation/webhook/music` |
 | Settings, Flow Music accounts, queue, history, webhook key | `%USERPROFILE%\.flowmusic-forge` | `~/.flowmusic-forge` |
 
 Your Flow Music accounts and queue stay on your computer. The licence server is only used to check your plan; see the [Privacy Policy](https://duckspace.net/privacy.html).

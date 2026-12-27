@@ -68,7 +68,7 @@ Ngoài app, bạn cần:
 
 ### Bước 3 - Đăng nhập &amp; mua gói
 
-**Tạo nhạc cần gói Flow Music Automation còn hạn, không có bản miễn phí.** Mở app, đăng nhập bằng Google. Chưa có gói vẫn xem và thiết lập được mọi thứ (tài khoản, prompt, cài đặt, Webhook API); màn mua gói mở ra khi bấm **Chạy ngay** / **Thêm vào hàng chờ**, hoặc từ nút **Mua gói** trên thanh tiêu đề. Gói là gói riêng, tách khỏi các gói của G-Labs Studio, tính theo thời hạn và không tự gia hạn:
+**Tạo nhạc cần gói Flow Music Automation còn hạn, không có bản miễn phí.** Mở app, đăng nhập bằng Google. Chưa có gói vẫn xem và thiết lập được mọi thứ (tài khoản, prompt, cài đặt, MCP & REST API); màn mua gói mở ra khi bấm **Chạy ngay** / **Thêm vào hàng chờ**, hoặc từ nút **Mua gói** trên thanh tiêu đề. Gói là gói riêng, tách khỏi các gói của G-Labs Studio, tính theo thời hạn và không tự gia hạn:
 
 | Thời hạn | Chuyển khoản QR (VietQR) | PayPal / USDT |
 |---|---|---|
@@ -106,7 +106,7 @@ App **tự cập nhật**: viên phiên bản trên thanh tiêu đề kiểm tra
 - **Theo dõi kết quả**: kiểu Gọn / Chi tiết, lọc Đang chạy / Xong / Lỗi, tìm theo prompt hay tên bài, nghe thử ngay trong app, thử lại bài lỗi bằng một nút. Danh sách hàng nghìn bài vẫn mượt.
 - **Báo khi xong**: thông báo hệ thống (kèm nháy taskbar trên Windows) khi cả hàng chờ chạy xong.
 - **Quản lý tài khoản**: credit từng tài khoản, gói, proxy riêng, bật / tắt, đăng nhập lại tài khoản hết phiên, mở hồ sơ Chrome của tài khoản. Email được che một phần (bấm con mắt để xem).
-- **Webhook API**: máy chủ REST cục bộ có cổng và khoá API riêng, để n8n, Make.com, script của bạn hay AI agent xếp bài vào hàng chờ và tải kết quả về. Tài liệu đầy đủ: [`WEBHOOK_INTEGRATION.vi.md`](WEBHOOK_INTEGRATION.vi.md).
+- **MCP & REST API**: máy chủ cục bộ có cổng và khoá riêng. Trợ lý AI như Claude Code, Codex, Cursor tạo nhạc qua MCP; n8n, Make.com và đoạn mã của bạn dùng REST API. Tài liệu đầy đủ: [`WEBHOOK_INTEGRATION.vi.md`](WEBHOOK_INTEGRATION.vi.md).
 - **6 ngôn ngữ**: English · Tiếng Việt · 简体中文 · Español · Русский · العربية (viết phải→trái); giao diện sáng / tối.
 
 ---
@@ -152,17 +152,18 @@ Danh sách tài khoản Flow Music với credit, gói, proxy và lần làm mớ
 
 Proxy nhận dạng `host:port`, `user:pass@host:port`, `host:port:user:pass` hoặc `http://` / `socks5://…`.
 
-### 🌐 Webhook API
+### 🌐 MCP & REST API
 
-![Webhook API](docs/screenshots/09-webhook.png)
+Cho trợ lý AI và phần mềm khác tạo nhạc bằng ứng dụng. Hai cách kết nối dùng chung cổng và khoá:
 
-Biến app thành máy chủ tự động hoá cục bộ. Tab có ba khối giống G-Labs Studio:
+- **Điều khiển Server**: IP (`127.0.0.1` = chỉ máy này, `0.0.0.0` hoặc IP LAN = máy khác trong mạng gọi được), cổng (mặc định `8799`), URL kèm nút sao chép, **Khởi động** / **Dừng Server**, và **Tự động khởi động server khi mở ứng dụng**.
+- **Khóa API**: **Tạo** đổi khoá mới (khoá cũ hết tác dụng ngay), **Sao chép** để chép khoá.
+- **MCP**: chọn Claude Code, Codex, Cursor, Claude Desktop hoặc trợ lý khác, sao chép câu có sẵn rồi dán vào trợ lý. Trợ lý tự cài, sau đó bạn chỉ cần tả bài hát mình muốn.
+- **REST API**: có sẵn ví dụ cho trợ lý AI, cURL, Python và n8n / Make. Ngoài tạo bài mới còn tải lên được âm thanh hoặc ảnh tham chiếu, kéo dài, phối lại, làm lại một đoạn, cắt, tách lớp nhạc và tạo video.
+- **Lưu trữ kết quả**: nhạc lưu ở thư mục riêng (`<thư mục lưu>/music`), có dung lượng đang dùng, tự xoá tệp cũ hơn 1 / 3 / 7 / 14 / 30 ngày và nút **Dọn dẹp** chỉ đụng tới thư mục con đó.
+- **Nhật ký request**: mọi lượt gọi kèm kết quả.
 
-- **Điều khiển Server**: IP (`127.0.0.1` = chỉ máy này, `0.0.0.0` hoặc IP LAN = máy khác trong mạng gọi được), cổng (mặc định `8799`), URL kèm nút sao chép, **Khởi động** / **Dừng Server**, và **Tự động khởi động server khi mở app**.
-- **Khóa API**: gửi kèm header `X-API-Key`. **Tạo** đổi khoá mới (khoá cũ hết tác dụng ngay), **Sao chép** để chép khoá.
-- **Lưu trữ kết quả**: nhạc tạo qua webhook lưu ở thư mục riêng (`<thư mục lưu>/music`), có dung lượng đang dùng, tự xoá file cũ hơn 1 / 3 / 7 / 14 / 30 ngày và nút **Dọn dẹp** chỉ đụng tới thư mục con đó.
-
-Gửi POST một prompt tới `/api/music/generate`, hỏi `/api/status/<task_id>` tới khi `completed`, rồi tải các bản từ các link trả về. Khối **Hướng dẫn sử dụng** có nút **Mở tài liệu webhook** để gửi cho AI agent; lược đồ đầy đủ ở [`WEBHOOK_INTEGRATION.vi.md`](WEBHOOK_INTEGRATION.vi.md) ([English](WEBHOOK_INTEGRATION.en.md)).
+Tài liệu đầy đủ: [`WEBHOOK_INTEGRATION.vi.md`](WEBHOOK_INTEGRATION.vi.md) ([English](WEBHOOK_INTEGRATION.en.md)).
 
 ### ⚙️ Cài đặt
 
@@ -193,7 +194,7 @@ Bên dưới là thông tin bản quyền: tài khoản, mã khách hàng, ngày
 | Thứ gì | Windows | macOS |
 |---|---|---|
 | Nhạc tạo ra (đổi được trong Cài đặt / trang Tạo nhạc) | `%USERPROFILE%\Music\Flow Music Automation` | `~/Music/Flow Music Automation` |
-| Kết quả Webhook API (đổi được ở tab Webhook API) | `%USERPROFILE%\Music\Flow Music Automation\webhook\music` | `~/Music/Flow Music Automation/webhook/music` |
+| Kết quả MCP & REST API (đổi được ở trang MCP & REST API) | `%USERPROFILE%\Music\Flow Music Automation\webhook\music` | `~/Music/Flow Music Automation/webhook/music` |
 | Cài đặt, tài khoản Flow Music, hàng chờ, lịch sử, khoá webhook | `%USERPROFILE%\.flowmusic-forge` | `~/.flowmusic-forge` |
 
 Tài khoản Flow Music và hàng chờ chỉ nằm trên máy bạn. Máy chủ bản quyền chỉ dùng để kiểm tra gói, xem [Chính sách quyền riêng tư](https://duckspace.net/privacy.html).
