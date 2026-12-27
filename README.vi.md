@@ -13,7 +13,7 @@
   <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-mac-intel.dmg"><img alt="Tải về cho macOS (Intel)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
-![Flow Music Automation](docs/screenshots/01-create.png)
+![Flow Music Automation](docs/screenshots/vi/cover.webp)
 
 ---
 
@@ -115,7 +115,7 @@ App **tự cập nhật**: viên phiên bản trên thanh tiêu đề kiểm tra
 
 ### 🎵 Tạo nhạc
 
-![Tạo nhạc](docs/screenshots/01-create.png)
+![Tạo nhạc](docs/screenshots/vi/create.webp)
 
 Cột trái là prompt và cài đặt, cột phải là kết quả chia theo task. Thanh trên cùng cho biết đã xong bao nhiêu prompt, bao nhiêu đang chạy, còn bao lâu.
 
@@ -134,19 +134,19 @@ Nút **Chạy ngay**: có prompt đang nhập thì thành task mới rồi chạ
 
 ### 📋 Hàng chờ
 
-![Hàng chờ](docs/screenshots/02-queue.png)
+![Hàng chờ](docs/screenshots/vi/queue.webp)
 
 Mỗi dòng là một task với số prompt, cài đặt, trạng thái, tiến độ và thư mục lưu. Task chạy lần lượt từ trên xuống: dùng mũi tên để đổi thứ tự, bút chì để đổi tên, bấm vào chế độ lưu hay thư mục để đổi nơi lưu (chỉ đổi được khi task chưa bắt đầu).
 
 ### 🎧 Kết quả
 
-![Kết quả chi tiết](docs/screenshots/03-results.png)
+![Kết quả chi tiết](docs/screenshots/vi/results.webp)
 
 Kiểu **Gọn** cho danh sách dài, kiểu **Chi tiết** có thanh nghe đầy đủ và tài khoản đã tạo bài. Bài lỗi ghi rõ lý do (quá thời gian, hết credit, mạng…); **Thử lại N bài lỗi** chạy lại cả loạt. **Dọn** chỉ xoá khỏi danh sách, file nhạc trên đĩa vẫn giữ.
 
 ### 👤 Tài khoản
 
-![Tài khoản](docs/screenshots/04-accounts.png)
+![Tài khoản](docs/screenshots/vi/accounts.webp)
 
 Danh sách tài khoản Flow Music với credit, gói, proxy và lần làm mới gần nhất. Mở thẻ là app tự làm mới tài khoản đã lâu chưa kiểm. Tài khoản hết phiên được đánh dấu đỏ, có nút **Đăng nhập lại** (giữ nguyên proxy). Tài khoản vừa bị Flow Music giới hạn sẽ "nghỉ" vài giây rồi tự dùng lại.
 
@@ -166,7 +166,7 @@ Gửi POST một prompt tới `/api/music/generate`, hỏi `/api/status/<task_id
 
 ### ⚙️ Cài đặt
 
-![Cài đặt](docs/screenshots/05-settings.png)
+![Cài đặt](docs/screenshots/vi/settings.webp)
 
 Ngôn ngữ, giao diện sáng / tối, thư mục lưu mặc định và định dạng tải:
 
@@ -182,7 +182,7 @@ Bên dưới là thông tin bản quyền: tài khoản, mã khách hàng, ngày
 
 ### 🌗 Giao diện sáng &amp; 🌍 ngôn ngữ
 
-![Giao diện sáng](docs/screenshots/07-light.png)
+![Giao diện sáng](docs/screenshots/vi/light.webp)
 
 ![Giao diện phải→trái (العربية)](docs/screenshots/08-rtl-arabic.png)
 

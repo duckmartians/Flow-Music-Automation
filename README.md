@@ -13,7 +13,7 @@
   <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-mac-intel.dmg"><img alt="Download for macOS (Intel)" src="https://img.shields.io/badge/Download-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
 </p>
 
-![Flow Music Automation](docs/screenshots/01-create.png)
+![Flow Music Automation](docs/screenshots/en/cover.webp)
 
 ---
 
@@ -115,7 +115,7 @@ The app **updates itself**: the version badge in the title bar checks GitHub Rel
 
 ### 🎵 Create
 
-![Create](docs/screenshots/01-create.png)
+![Create](docs/screenshots/en/create.webp)
 
 Prompts and settings on the left, results grouped by task on the right. The bar at the top shows how many prompts are done, how many are running and how long is left.
 
@@ -134,19 +134,19 @@ Prompts and settings on the left, results grouped by task on the right. The bar 
 
 ### 📋 Queue
 
-![Queue](docs/screenshots/02-queue.png)
+![Queue](docs/screenshots/en/queue.webp)
 
 Each row is a task with its prompt count, settings, status, progress and save folder. Tasks run from the top down: use the arrows to reorder, the pencil to rename, and click the save mode or folder to change where it saves (only before the task has started).
 
 ### 🎧 Results
 
-![Detailed results](docs/screenshots/03-results.png)
+![Detailed results](docs/screenshots/en/results.webp)
 
 **Compact** suits long lists; **Detailed** adds full players and the account that made each song. Failed songs say why (timeout, out of credits, network…); **Retry N failed** runs them all again. **Clean up** only removes songs from the list; the files stay on disk.
 
 ### 👤 Accounts
 
-![Accounts](docs/screenshots/04-accounts.png)
+![Accounts](docs/screenshots/en/accounts.webp)
 
 Your Flow Music accounts with credits, tier, proxy and last refresh. Opening the tab refreshes accounts that haven't been checked for a while. An expired session is marked red with a **Sign in again** button (the proxy is kept). An account Flow Music just rate-limited rests for a few seconds and comes back on its own.
 
@@ -166,7 +166,7 @@ POST a prompt to `/api/music/generate`, poll `/api/status/<task_id>` until it is
 
 ### ⚙️ Settings
 
-![Settings](docs/screenshots/05-settings.png)
+![Settings](docs/screenshots/en/settings.webp)
 
 Language, light / dark theme, default save folder and download format:
 
@@ -182,7 +182,7 @@ Below that is your licence: account, customer ID and expiry date.
 
 ### 🌗 Light theme &amp; 🌍 languages
 
-![Light theme](docs/screenshots/07-light.png)
+![Light theme](docs/screenshots/en/light.webp)
 
 ![Right-to-left layout (العربية)](docs/screenshots/08-rtl-arabic.png)
 
