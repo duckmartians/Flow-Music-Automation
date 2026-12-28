@@ -107,9 +107,13 @@ Kiểu Gọn cho danh sách dài, kiểu Chi tiết có thanh nghe ngay trong �
 
 **Dừng** đưa bài đang tạo về hàng chờ; bấm **Chạy ngay** lại thì ứng dụng nối tiếp đúng bài đã gửi, không tạo lại từ đầu. Đóng ứng dụng rồi mở lại, hàng chờ vẫn còn nguyên.
 
+<img alt="Flow Music Automation: Dừng mà không tốn thêm credit" src="docs/screenshots/vi/stop.webp" width="760">
+
 ### Nhập prompt từ tệp
 
 Nhận **TXT**, **CSV** (tự nhận dấu phẩy / chấm phẩy và cột "prompt", ô có xuống dòng vẫn là một prompt) và **Excel .xlsx**; kéo thả tệp vào ô cũng được. Tệp lưu bằng bảng mã Windows cũ vẫn đọc đúng chữ có dấu. Bản nháp được tự lưu, đóng ứng dụng cũng không mất.
+
+<img alt="Flow Music Automation: Nhập prompt từ tệp" src="docs/screenshots/vi/import.webp" width="760">
 
 ### Nhiều tài khoản, tự đổi khi lỗi
 

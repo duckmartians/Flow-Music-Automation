@@ -107,9 +107,13 @@ Compact view for long lists, Detailed view with players right in the app. Filter
 
 **Stop** puts songs in progress back in the queue; **Run now** picks each one up where it was instead of generating it again. Close the app and the queue is still there when you reopen it.
 
+<img alt="Flow Music Automation: Stop without wasting credits" src="docs/screenshots/en/stop.webp" width="760">
+
 ### Import prompts from a file
 
 Takes **TXT**, **CSV** (comma or semicolon detected, a "prompt" column is picked up, a cell with line breaks stays one prompt) and **Excel .xlsx**; you can also drag the file onto the box. Files saved in an old Windows code page still read correctly. Drafts save themselves, so closing the app loses nothing.
+
+<img alt="Flow Music Automation: Import prompts from a file" src="docs/screenshots/en/import.webp" width="760">
 
 ### Many accounts, automatic failover
 
