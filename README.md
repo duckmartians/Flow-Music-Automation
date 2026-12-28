@@ -68,17 +68,9 @@ Besides the app, you need:
 
 ### Step 3 - Sign in &amp; get a plan
 
-**Creating music needs an active Flow Music Automation plan. There is no free tier.** Open the app and sign in with Google. Without a plan you can still look around and set everything up (accounts, prompts, settings, MCP & REST API); the purchase screen opens when you press **Run now** / **Add to queue**, or from the **Get a plan** button in the title bar. The plan is separate from the G-Labs Studio plans, is time-based and never auto-renews:
+**Creating music needs an active Flow Music Automation plan. There is no free tier.** Open the app and sign in with Google. Without a plan you can still look around and set everything up (accounts, prompts, settings, MCP & REST API); the purchase screen opens when you press **Run now** / **Add to queue**, or from the **Get a plan** button in the title bar. The plan is separate from the G-Labs Studio plans, is time-based and never auto-renews.
 
-| Duration | Bank QR (VietQR) | PayPal / USDT |
-|---|---|---|
-| 1 month | 70,000₫ | $4 |
-| 6 months | 350,000₫ | $20 |
-| 1 year | 700,000₫ | $40 |
-
-![Purchase screen](docs/screenshots/06-buy.png)
-
-Every plan unlocks every feature. Pay right inside the app by **bank QR (VietQR)**, **PayPal** or **USDT** (USDT is activated by hand: after paying, message [@duckmartians](https://t.me/duckmartians) on Telegram as the purchase screen explains). One account runs on **one computer at a time**: signing in on another computer signs the old one out. The green badge in the title bar shows when your plan expires.
+Every plan unlocks every feature. Prices are shown inside the app, and you pay there too. One account runs on **one computer at a time**: signing in on another computer signs the old one out. The green badge in the title bar shows when your plan expires.
 
 The app **updates itself**: the version badge in the title bar checks GitHub Releases, downloads the new installer and **checks its SHA-256 checksum** against the one GitHub publishes before using it; a corrupted or altered download is never installed. On Windows the app runs the new installer right away; on macOS it opens the new `.dmg` so you can drag the app into Applications again.
 

@@ -68,17 +68,9 @@ Ngoài app, bạn cần:
 
 ### Bước 3 - Đăng nhập &amp; mua gói
 
-**Tạo nhạc cần gói Flow Music Automation còn hạn, không có bản miễn phí.** Mở app, đăng nhập bằng Google. Chưa có gói vẫn xem và thiết lập được mọi thứ (tài khoản, prompt, cài đặt, MCP & REST API); màn mua gói mở ra khi bấm **Chạy ngay** / **Thêm vào hàng chờ**, hoặc từ nút **Mua gói** trên thanh tiêu đề. Gói là gói riêng, tách khỏi các gói của G-Labs Studio, tính theo thời hạn và không tự gia hạn:
+**Tạo nhạc cần gói Flow Music Automation còn hạn, không có bản miễn phí.** Mở app, đăng nhập bằng Google. Chưa có gói vẫn xem và thiết lập được mọi thứ (tài khoản, prompt, cài đặt, MCP & REST API); màn mua gói mở ra khi bấm **Chạy ngay** / **Thêm vào hàng chờ**, hoặc từ nút **Mua gói** trên thanh tiêu đề. Gói là gói riêng, tách khỏi các gói của G-Labs Studio, tính theo thời hạn và không tự gia hạn.
 
-| Thời hạn | Chuyển khoản QR (VietQR) | PayPal / USDT |
-|---|---|---|
-| 1 tháng | 70.000₫ | $4 |
-| 6 tháng | 350.000₫ | $20 |
-| 1 năm | 700.000₫ | $40 |
-
-![Mua gói](docs/screenshots/06-buy.png)
-
-Gói nào cũng mở toàn bộ tính năng. Thanh toán ngay trong app bằng **QR ngân hàng (VietQR)**, **PayPal** hoặc **USDT** (USDT kích hoạt thủ công: trả xong nhắn Telegram [@duckmartians](https://t.me/duckmartians) như màn mua gói hướng dẫn). Một tài khoản dùng **một máy tại một thời điểm**: đăng nhập máy khác thì máy cũ bị đẩy ra. Ô xanh trên thanh tiêu đề hiện ngày hết hạn gói.
+Gói nào cũng mở toàn bộ tính năng. Xem giá và thanh toán ngay trong ứng dụng. Một tài khoản dùng **một máy tại một thời điểm**: đăng nhập máy khác thì máy cũ bị đẩy ra. Ô xanh trên thanh tiêu đề hiện ngày hết hạn gói.
 
 App **tự cập nhật**: viên phiên bản trên thanh tiêu đề kiểm tra GitHub Releases, tải bộ cài mới và **kiểm mã băm SHA-256** với mã GitHub công bố trước khi dùng; tệp tải về bị hỏng hoặc bị sửa sẽ không bao giờ được cài. Trên Windows app chạy bộ cài mới luôn; trên macOS app mở tệp `.dmg` mới để bạn kéo app vào Applications lần nữa.
 
