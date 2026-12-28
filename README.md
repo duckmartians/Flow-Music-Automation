@@ -1,6 +1,6 @@
-<h1 align="center">Flow Music Automation</h1>
+<h1 align="center">Flow Music Automation: Batch music creation on Google Flow Music</h1>
 
-<p align="center"><b>A desktop app (Windows &amp; macOS) for batch music creation on Google Flow Music (Lyria): paste a whole list of prompts, split them into queued tasks, run them in parallel across several accounts and save MP3 / M4A / WAV straight to your computer.</b></p>
+<p align="center"><b>Paste a hundred prompts and the app generates the music on Google Flow Music across several accounts at once, saved neatly folder by folder.</b></p>
 
 <p align="center">
   <b>English</b> ·
@@ -8,18 +8,23 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-setup.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-mac-arm64.dmg"><img alt="Download for macOS (Apple Silicon)" src="https://img.shields.io/badge/Download-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-mac-intel.dmg"><img alt="Download for macOS (Intel)" src="https://img.shields.io/badge/Download-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-setup.exe"><img alt="Flow Music Automation: Download Windows" src="https://img.shields.io/badge/Download-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-mac-arm64.dmg"><img alt="Flow Music Automation: Download Mac Apple Silicon" src="https://img.shields.io/badge/Download-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-mac-intel.dmg"><img alt="Flow Music Automation: Download Mac Intel" src="https://img.shields.io/badge/Download-Mac%20Intel-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/en/flow-music-automation/"><img alt="Website" src="https://img.shields.io/badge/Website-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
-![Flow Music Automation](docs/screenshots/en/cover.webp)
+<p align="center"><a href="https://duckspace.net/en/flow-music-automation/"><img alt="Flow Music Automation - Batch music creation on Google Flow Music" src="docs/screenshots/en/cover.webp" width="860"></a></p>
+
+Batch music creation on Google Flow Music (Lyria): paste a prompt list, queue tasks, run them in parallel across several accounts and save MP3, M4A or WAV to your computer.
+
+**Full guide, screenshots and videos: [duckspace.net/en/flow-music-automation](https://duckspace.net/en/flow-music-automation/)**
 
 ---
 
-## Installation
+## Get started
 
-### Step 1 - Pick the right file for your computer
+### Download
 
 Open the latest release under **[Releases](https://github.com/duckmartians/Flow-Music-Automation/releases/latest)** and download the file that matches your computer:
 
@@ -42,7 +47,7 @@ Besides the app, you need:
 | **Google Chrome** | The app opens Chrome so you can sign in to your Flow Music accounts |
 | **Flow Music accounts** | One or more Google accounts that can use [flowmusic.app](https://www.flowmusic.app); songs are paid for with these accounts' credits |
 
-### Step 2 - Install
+### Install
 
 <details open>
 <summary><b>🪟 On Windows</b></summary>
@@ -66,118 +71,86 @@ Besides the app, you need:
 
 </details>
 
-### Step 3 - Sign in &amp; get a plan
+### First steps
 
-**Creating music needs an active Flow Music Automation plan. There is no free tier.** Open the app and sign in with Google. Without a plan you can still look around and set everything up (accounts, prompts, settings, MCP & REST API); the purchase screen opens when you press **Run now** / **Add to queue**, or from the **Get a plan** button in the title bar. The plan is separate from the G-Labs Studio plans, is time-based and never auto-renews.
+1. **Add your Flow Music accounts** - Click Sign in with browser and sign in to Google in the Chrome window that opens; the app captures the session itself, so there is nothing to paste. Add as many accounts as you like.
+2. **Paste prompts, split into tasks** - One prompt per line, or import a TXT / CSV / Excel file. Pick the model, threads and save mode, then Add to queue; line up as many tasks as you need.
+3. **Press Run now** - Tasks run one after another; each prompt makes 1-2 tracks, saved in the task's own folder and numbered in prompt order.
 
-Every plan unlocks every feature. Prices are shown inside the app, and you pay there too. One account runs on **one computer at a time**: signing in on another computer signs the old one out. The green badge in the title bar shows when your plan expires.
-
-The app **updates itself**: the version badge in the title bar checks GitHub Releases, downloads the new installer and **checks its SHA-256 checksum** against the one GitHub publishes before using it; a corrupted or altered download is never installed. On Windows the app runs the new installer right away; on macOS it opens the new `.dmg` so you can drag the app into Applications again.
-
----
-
-## First run
-
-1. **Add your Flow Music accounts** on the **Accounts** tab: click **Sign in with browser**, sign in to Google in the Chrome window that opens, and the app captures the session itself (nothing to paste). Repeat for each account. If you use proxies, paste one in the box next to the button first.
-2. **Enter prompts** on the **Create** tab: one prompt per line, or **Import file** from TXT / CSV / Excel. Each prompt makes **1-2 tracks**.
-3. **Choose the model and how to save**: model, lyrics, production, threads, save mode, task name, save folder.
-4. Click **Run now**. To line up several batches, click **Add to queue** for each one and then **Run now**: the tasks run one after another.
-5. Finished songs appear in the list right away: click ▶ to listen, or the folder icon to show the file in Explorer / Finder.
+[Watch the video tutorial](https://www.youtube.com/watch?v=nittyboAXuk)
 
 ---
 
 ## Features
 
-- **Batch prompts**: one prompt per line, or split by blank lines so one prompt can span several lines (JSON, for example). Import TXT, CSV (`,` or `;` detected, a "prompt" column is picked up), Excel `.xlsx`, or drag a file onto the box. Drafts are saved automatically.
-- **Task queue** (like G-Labs Studio): every batch you add is a task that keeps the model, settings and save folder it was added with. Rename, reorder, change the folder or remove tasks in the **Queue** window.
-- **Parallel across accounts**: set total threads (1-20) and threads per account (1-12). When an account runs out of credits, is rate-limited or its session expires, the app moves the song to another account.
-- **Stop without losing credits**: **Stop** puts songs in progress back in the queue; **Run now** picks each one up where it was instead of generating it again. Close the app and the queue is still there when you reopen it.
-- **Lyria models**: Lyria 4 / Lyria 3.5, Standard / Pro lyrics, Standard / Fast production.
-- **Formats**: **M4A** (the original, small), **MP3** 128-320 kbps (encoded on your computer from the original WAV), **WAV** (lossless). Cover art is saved alongside.
-- **Easy-to-find files**: one folder per task (named by date, time and task name) or everything in one folder; files are numbered `1-1`, `1-2`, `2-1`… in prompt order.
-- **Follow the results**: Compact / Detailed views, Active / Done / Failed filters, search by prompt or title, listen inside the app, retry every failed song with one button. Lists of thousands of songs stay smooth.
-- **Know when it's done**: a system notification (plus a flashing taskbar button on Windows) when the whole queue finishes.
-- **Account manager**: credits, tier, per-account proxy, on/off switch, sign in again when a session expires, open the account's Chrome profile. Emails are partly hidden (click the eye to show them).
-- **MCP & REST API**: a local server with its own port and key. AI agents such as Claude Code, Codex and Cursor create music through MCP; n8n, Make.com and your own scripts use the REST API. Full reference: [`WEBHOOK_INTEGRATION.en.md`](WEBHOOK_INTEGRATION.en.md).
-- **6 languages**: English · Tiếng Việt · 简体中文 · Español · Русский · العربية (right-to-left); light and dark themes.
+Shown with sample data.
+
+### Batch prompts, run in parallel
+
+One prompt per line, or split by blank lines so a prompt can span several lines (JSON). Set **total threads** (1-20) and **threads per account** (1-12); the top bar shows how much is done and how long is left.
+
+<img alt="Flow Music Automation: Batch prompts, run in parallel" src="docs/screenshots/en/create.webp" width="760">
+
+### A task queue
+
+Every **Add to queue** is a task that keeps the model, settings and save folder it was added with. Rename, reorder, change the folder or remove tasks; they run from the top down.
+
+<img alt="Flow Music Automation: A task queue" src="docs/screenshots/en/queue.webp" width="760">
+
+### Listen &amp; retry failures
+
+Compact view for long lists, Detailed view with players right in the app. Filter Active / Done / Failed and search by prompt or title; failed songs say why and run again with one button.
+
+<img alt="Flow Music Automation: Listen &amp; retry failures" src="docs/screenshots/en/results.webp" width="760">
+
+### Stop without wasting credits
+
+**Stop** puts songs in progress back in the queue; **Run now** picks each one up where it was instead of generating it again. Close the app and the queue is still there when you reopen it.
+
+### Import prompts from a file
+
+Takes **TXT**, **CSV** (comma or semicolon detected, a "prompt" column is picked up, a cell with line breaks stays one prompt) and **Excel .xlsx**; you can also drag the file onto the box. Files saved in an old Windows code page still read correctly. Drafts save themselves, so closing the app loses nothing.
+
+### Many accounts, automatic failover
+
+Credits and tier for every account in one list. When an account runs out of credits, is rate-limited or its session expires, the song moves to another account; expired accounts get a **Sign in again** button. Emails are partly hidden for screenshots.
+
+<img alt="Flow Music Automation: Many accounts, automatic failover" src="docs/screenshots/en/accounts.webp" width="760">
+
+### MP3, M4A or WAV
+
+**M4A** is the small original (~3 MB per song), **MP3** 128-320 kbps is encoded on your computer from the original WAV, **WAV** is lossless (~30 MB per song). Files are numbered `1-1`, `1-2`… in prompt order, with cover art alongside.
+
+<img alt="Flow Music Automation: MP3, M4A or WAV" src="docs/screenshots/en/settings.webp" width="760">
+
+### 6 languages, light &amp; dark
+
+English, Tiếng Việt, 简体中文, Español, Русский and العربية (right-to-left), in a light or dark theme. When the queue finishes, your computer shows a notification.
+
+<img alt="Flow Music Automation: 6 languages, light &amp; dark" src="docs/screenshots/en/light.webp" width="760">
 
 ---
 
-## Screens
+## Plans
 
-### 🎵 Create
+One plan, time-based, no auto-renewal. The Flow Music Automation plan is its own plan, separate from G-Labs Studio Plus/Max. Prices are shown inside the app, and you pay there too.
 
-![Create](docs/screenshots/en/create.webp)
-
-Prompts and settings on the left, results grouped by task on the right. The bar at the top shows how many prompts are done, how many are running and how long is left.
-
-| Field | Meaning |
+| Plan | What you get |
 |---|---|
-| **Model** | Lyria 4 or Lyria 3.5 |
-| **Lyrics** | Standard, or Pro (better lyrics, slower) |
-| **Production** | Standard, or Fast (finishes sooner) |
-| **Total threads** | Songs created at the same time across all accounts (1-20) |
-| **Per account** | Songs at the same time on one account (1-12) |
-| **Timeout** | Minutes to wait per song; after that it tries another account (1-30) |
-| **Save mode** | Folder per task, or all in one folder |
-| **Task name** | Leave empty to name it by date and time |
+| **Flow Music Automation plan** | Unlimited prompts and tasks · Parallel runs across many accounts · MP3, M4A, WAV with cover art · 1 computer at a time |
 
-**Run now**: with prompts typed, they become a new task and run; with none, the queue continues. **Pause**: running songs finish, waiting ones stay queued. **Stop**: interrupts running songs too and puts them back in the queue.
+---
 
-### 📋 Queue
+## Requirements and details
 
-![Queue](docs/screenshots/en/queue.webp)
-
-Each row is a task with its prompt count, settings, status, progress and save folder. Tasks run from the top down: use the arrows to reorder, the pencil to rename, and click the save mode or folder to change where it saves (only before the task has started).
-
-### 🎧 Results
-
-![Detailed results](docs/screenshots/en/results.webp)
-
-**Compact** suits long lists; **Detailed** adds full players and the account that made each song. Failed songs say why (timeout, out of credits, network…); **Retry N failed** runs them all again. **Clean up** only removes songs from the list; the files stay on disk.
-
-### 👤 Accounts
-
-![Accounts](docs/screenshots/en/accounts.webp)
-
-Your Flow Music accounts with credits, tier, proxy and last refresh. Opening the tab refreshes accounts that haven't been checked for a while. An expired session is marked red with a **Sign in again** button (the proxy is kept). An account Flow Music just rate-limited rests for a few seconds and comes back on its own.
-
-Proxies can be `host:port`, `user:pass@host:port`, `host:port:user:pass` or `http://` / `socks5://…`.
-
-### 🌐 MCP & REST API
-
-Let AI agents and other programs create music with the app. Both ways in use the same port and key:
-
-- **Server Control**: IP (`127.0.0.1` = this computer only, `0.0.0.0` or a LAN IP = other machines on your network), port (default `8799`), URL with a copy button, **Start Server** / **Stop Server**, and **Auto-start server when app launches**.
-- **API Key**: **Generate** makes a new key (the old one stops working at once), **Copy** copies it.
-- **MCP**: choose Claude Code, Codex, Cursor, Claude Desktop or another agent, copy the sentence and paste it into the agent. It sets itself up, then you just describe the song you want.
-- **REST API**: ready-made examples for an AI agent, cURL, Python and n8n / Make. Besides creating songs, it can upload audio or image references, extend, remix, redo a part, trim, split into stems and make videos.
-- **Result storage**: these songs are saved in their own folder (`<save folder>/music`), with disk usage, auto-delete for files older than 1 / 3 / 7 / 14 / 30 days and a **Clean up** button that only touches that subfolder.
-- **Request log**: every call with its result.
-
-Full reference: [`WEBHOOK_INTEGRATION.en.md`](WEBHOOK_INTEGRATION.en.md) ([Tiếng Việt](WEBHOOK_INTEGRATION.vi.md)).
-
-### ⚙️ Settings
-
-![Settings](docs/screenshots/en/settings.webp)
-
-Language, light / dark theme, default save folder and download format:
-
-| Choice | File | Notes |
-|---|---|---|
-| **M4A** | `.m4a` | The original AAC file from Flow Music, small (~3 MB per song) |
-| **MP3** | `.mp3` | Encoded on your computer from the original WAV, 128 / 192 / 256 / 320 kbps; plays everywhere |
-| **WAV** | `.wav` | The original lossless file, best quality (~30 MB per song) |
-
-**Result storage** shows how much space the songs take, can auto-delete songs older than N days, has a **Clean up** button (only files the app created: date-named task folders and songs in the history) and **Clear profile cache** for the Chrome profiles of your accounts (you stay signed in).
-
-Below that is your licence: account, customer ID and expiry date.
-
-### 🌗 Light theme &amp; 🌍 languages
-
-![Light theme](docs/screenshots/en/light.webp)
-
-![Right-to-left layout (العربية)](docs/screenshots/08-rtl-arabic.png)
+| | |
+|---|---|
+| **Operating system** | Windows 10 / 11 x64 · macOS Apple Silicon · macOS Intel |
+| **Extra installs** | Google Chrome (to sign in to your Flow Music accounts) |
+| **Account** | Your account (Google sign-in) with an active Flow Music Automation plan, plus one or more Google accounts that can use flowmusic.app |
+| **Languages** | 6: English, Tiếng Việt, 简体中文, Español, Русский, العربية (right-to-left) |
+| **Version** | [See the latest release on GitHub](https://github.com/duckmartians/Flow-Music-Automation/releases/latest) · the app updates itself |
+| **Installing** | On Windows the installer is digitally signed by DUCKMARTIANS (if SmartScreen still appears for a new version, click *More info → Run anyway*); on macOS right-click → *Open* the first time. |
 
 ---
 
@@ -218,3 +191,60 @@ Support: Telegram [@duckmartians](https://t.me/duckmartians) · [duckspace.net/s
 ---
 
 <sub>Flow Music Automation is an independent tool, not affiliated with or endorsed by Google. "Flow Music" and "Lyria" are trademarks of their owners. You are responsible for following Flow Music's terms and for your right to use the music you create.</sub>
+
+---
+
+## FAQ
+
+**Where do the music credits come from?**<br>
+From the Flow Music accounts you add to the app. The Flow Music Automation plan only unlocks the app; it doesn't include credits.
+
+**How many songs does one prompt make?**<br>
+One or two tracks, just like on flowmusic.app. Flow Music decides this for each prompt.
+
+**Do I lose credits if I press Stop mid-run?**<br>
+No extra credits: songs already sent are kept, and Run now resumes and downloads them instead of generating them again.
+
+**Can I import prompts from Excel?**<br>
+Yes: TXT, CSV (comma or semicolon, a "prompt" column is picked up) and Excel `.xlsx` (column A). You can also drag the file onto the box.
+
+**Is there a free trial?**<br>
+No - the app needs an active plan; without one it opens the purchase screen. You can buy the 1-month plan to try it.
+
+**How many computers can I use?**<br>
+One at a time - signing in on another computer signs the old one out.
+
+**Where do my music and data go?**<br>
+Music goes to `Music/Flow Music Automation` (changeable). Your Flow Music accounts, queue and settings stay on your computer. The license server is only used to check your plan - see the [Privacy Policy](https://duckspace.net/privacy.html#en).
+
+**macOS says the app is damaged / won't open?**<br>
+The app isn't signed with Apple. Right-click → *Open* the first time, or run `xattr -dr com.apple.quarantine "/Applications/Flow Music Automation.app"`.
+
+**Where do I see prices and pay?**<br>
+See prices and buy inside the app. The green badge in the title bar shows when your plan expires.
+
+**Can I get a refund?**<br>
+Yes, within the first 24 hours after payment. Details in the [Refund Policy](https://duckspace.net/refunds.html#en).
+
+---
+
+## Documentation
+
+- [Detailed guide](docs/GUIDE.md): every page, option and tip
+- [MCP and REST API reference](WEBHOOK_INTEGRATION.en.md)
+
+---
+
+## More tools
+
+- [Suno Downloader](https://duckspace.net/en/suno-downloader/)
+- [G-Labs Music Forge](https://duckspace.net/en/music-forge/)
+- [G-Labs Studio](https://duckspace.net/en/g-labs-studio/)
+- [G-Labs Voice Studio](https://duckspace.net/en/voice-studio/)
+- [See every app](https://duckspace.net/en/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/en/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>Flow Music Automation is an independent tool, not affiliated with, sponsored or endorsed by Google. "Flow Music" and "Lyria" are trademarks of their owners. You are responsible for following Flow Music's terms and for your right to use the music you create.</sub>

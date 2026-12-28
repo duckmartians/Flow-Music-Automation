@@ -1,6 +1,6 @@
-<h1 align="center">Flow Music Automation</h1>
+<h1 align="center">Flow Music Automation: Tạo nhạc hàng loạt trên Google Flow Music</h1>
 
-<p align="center"><b>App desktop (Windows &amp; macOS) tạo nhạc hàng loạt trên Google Flow Music (Lyria): dán cả danh sách prompt, chia task vào hàng chờ, chạy song song trên nhiều tài khoản và tự lưu MP3 / M4A / WAV về máy.</b></p>
+<p align="center"><b>Dán cả trăm prompt, ứng dụng tự tạo nhạc trên Google Flow Music bằng nhiều tài khoản cùng lúc và lưu gọn vào từng thư mục.</b></p>
 
 <p align="center">
   <a href="README.md">English</a> ·
@@ -8,18 +8,23 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-setup.exe"><img alt="Tải về cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-mac-arm64.dmg"><img alt="Tải về cho macOS (Apple Silicon)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Apple%20Silicon-000000?style=for-the-badge&logo=apple&logoColor=white"></a>&nbsp;
-  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-mac-intel.dmg"><img alt="Tải về cho macOS (Intel)" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-macOS%20Intel-555555?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-setup.exe"><img alt="Flow Music Automation: Tải về Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Windows-0078D6?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTAgMGgxMS40djExLjRIMHpNMTIuNiAwSDI0djExLjRIMTIuNnpNMCAxMi42aDExLjRWMjRIMHpNMTIuNiAxMi42SDI0VjI0SDEyLjZ6Ii8%2BPC9zdmc%2B&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-mac-arm64.dmg"><img alt="Flow Music Automation: Tải về Mac Apple Silicon" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Apple%20Silicon-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://github.com/duckmartians/Flow-Music-Automation/releases/latest/download/Flow-Music-Automation-mac-intel.dmg"><img alt="Flow Music Automation: Tải về Mac Intel" src="https://img.shields.io/badge/T%E1%BA%A3i%20v%E1%BB%81-Mac%20Intel-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://duckspace.net/flow-music-automation/"><img alt="Trang web" src="https://img.shields.io/badge/Trang%20web-duckspace.net-E8590C?style=for-the-badge"></a>
 </p>
 
-![Flow Music Automation](docs/screenshots/vi/cover.webp)
+<p align="center"><a href="https://duckspace.net/flow-music-automation/"><img alt="Flow Music Automation - Tạo nhạc hàng loạt trên Google Flow Music" src="docs/screenshots/vi/cover.webp" width="860"></a></p>
+
+Ứng dụng tạo nhạc hàng loạt trên Google Flow Music (Lyria): dán danh sách prompt, xếp task vào hàng chờ, chạy song song trên nhiều tài khoản và tự lưu MP3, M4A, WAV về máy.
+
+**Hướng dẫn đầy đủ, ảnh và video: [duckspace.net/flow-music-automation](https://duckspace.net/flow-music-automation/)**
 
 ---
 
-## Cài đặt
+## Bắt đầu
 
-### Bước 1 - Chọn đúng bản cho máy của bạn
+### Tải về
 
 Mở bản phát hành mới nhất ở **[Releases](https://github.com/duckmartians/Flow-Music-Automation/releases/latest)** rồi tải tệp đúng với máy:
 
@@ -35,21 +40,21 @@ Mở bản phát hành mới nhất ở **[Releases](https://github.com/duckmart
 
 > Tải nhầm bản **Intel** cho máy Apple thì vẫn chạy được nhưng chậm hơn; còn tải nhầm bản **arm64** cho máy Intel sẽ **không mở được**. Nên chọn đúng.
 
-Ngoài app, bạn cần:
+Ngoài ứng dụng, bạn cần:
 
 | Cần có | Ghi chú |
 |---|---|
-| **Google Chrome** | App mở Chrome để bạn đăng nhập tài khoản Flow Music |
+| **Google Chrome** | Ứng dụng mở Chrome để bạn đăng nhập tài khoản Flow Music |
 | **Tài khoản Flow Music** | Một hoặc nhiều tài khoản Google đã dùng được [flowmusic.app](https://www.flowmusic.app); nhạc tạo ra trừ credit của các tài khoản này |
 
-### Bước 2 - Cài đặt
+### Cài đặt
 
 <details open>
 <summary><b>🪟 Trên Windows</b></summary>
 
 1. Mở tệp **`Flow-Music-Automation-setup.exe`** vừa tải.
 2. Bộ cài đã ký số, nhà phát hành **DUCKMARTIANS**. Nếu bản mới vẫn hiện bảng **"Windows protected your PC"** (SmartScreen), kiểm tra nhà phát hành là DUCKMARTIANS rồi bấm **More info** → **Run anyway**.
-3. Bộ cài tự chạy (không cần quyền admin, không phải chọn thư mục) và tự mở app khi cài xong. Lần sau mở **Flow Music Automation** từ **Start Menu** hoặc lối tắt ngoài màn hình.
+3. Bộ cài tự chạy (không cần quyền admin, không phải chọn thư mục) và tự mở ứng dụng khi cài xong. Lần sau mở **Flow Music Automation** từ **Start Menu** hoặc lối tắt ngoài màn hình.
 
 </details>
 
@@ -57,127 +62,95 @@ Ngoài app, bạn cần:
 <summary><b>🍎 Trên macOS</b></summary>
 
 1. Mở tệp **`.dmg`** vừa tải, rồi **kéo Flow Music Automation vào thư mục Applications**.
-2. Vào **Applications**, **chuột phải** (hoặc Control-click) vào **Flow Music Automation** → **Open** → bấm **Open** lần nữa trong hộp thoại. *(App chỉ ký ad-hoc, không có Apple Developer ID, nên **lần đầu** phải mở theo cách này; từ lần sau mở bình thường.)*
-3. Nếu macOS báo app **"bị hỏng / không mở được"**, hoặc không có nút Open, mở **Terminal** và dán:
+2. Vào **Applications**, **chuột phải** (hoặc Control-click) vào **Flow Music Automation** → **Open** → bấm **Open** lần nữa trong hộp thoại. *(Ứng dụng chỉ ký ad-hoc, không có Apple Developer ID, nên **lần đầu** phải mở theo cách này; từ lần sau mở bình thường.)*
+3. Nếu macOS báo ứng dụng **"bị hỏng / không mở được"**, hoặc không có nút Open, mở **Terminal** và dán:
    ```bash
    xattr -dr com.apple.quarantine "/Applications/Flow Music Automation.app"
    ```
-   Rồi mở lại app.
+   Rồi mở lại ứng dụng.
 
 </details>
 
-### Bước 3 - Đăng nhập &amp; mua gói
+### Các bước đầu tiên
 
-**Tạo nhạc cần gói Flow Music Automation còn hạn, không có bản miễn phí.** Mở app, đăng nhập bằng Google. Chưa có gói vẫn xem và thiết lập được mọi thứ (tài khoản, prompt, cài đặt, MCP & REST API); màn mua gói mở ra khi bấm **Chạy ngay** / **Thêm vào hàng chờ**, hoặc từ nút **Mua gói** trên thanh tiêu đề. Gói là gói riêng, tách khỏi các gói của G-Labs Studio, tính theo thời hạn và không tự gia hạn.
+1. **Thêm tài khoản Flow Music** - Bấm Đăng nhập bằng trình duyệt rồi đăng nhập Google trong cửa sổ Chrome vừa mở; ứng dụng tự lấy phiên, bạn không phải dán gì. Thêm bao nhiêu tài khoản cũng được.
+2. **Dán prompt, chia task** - Mỗi dòng một prompt hoặc nhập tệp TXT / CSV / Excel. Chọn model, số luồng, chế độ lưu rồi Thêm vào hàng chờ; xếp bao nhiêu task cũng được.
+3. **Bấm Chạy ngay** - Các task chạy lần lượt, mỗi prompt ra 1-2 bản nhạc, được lưu vào thư mục riêng của task và đánh số theo thứ tự prompt.
 
-Gói nào cũng mở toàn bộ tính năng. Xem giá và thanh toán ngay trong ứng dụng. Một tài khoản dùng **một máy tại một thời điểm**: đăng nhập máy khác thì máy cũ bị đẩy ra. Ô xanh trên thanh tiêu đề hiện ngày hết hạn gói.
-
-App **tự cập nhật**: viên phiên bản trên thanh tiêu đề kiểm tra GitHub Releases, tải bộ cài mới và **kiểm mã băm SHA-256** với mã GitHub công bố trước khi dùng; tệp tải về bị hỏng hoặc bị sửa sẽ không bao giờ được cài. Trên Windows app chạy bộ cài mới luôn; trên macOS app mở tệp `.dmg` mới để bạn kéo app vào Applications lần nữa.
-
----
-
-## Lần chạy đầu tiên
-
-1. **Thêm tài khoản Flow Music** ở thẻ **Tài khoản**: bấm **Đăng nhập bằng trình duyệt**, đăng nhập Google trong cửa sổ Chrome vừa mở, app tự lấy phiên (không phải dán gì). Lặp lại cho mỗi tài khoản. Có proxy thì dán vào ô bên cạnh trước khi bấm.
-2. **Nhập prompt** ở thẻ **Tạo nhạc**: mỗi dòng một prompt, hoặc **Nhập tệp** TXT / CSV / Excel. Mỗi prompt ra **1-2 bản nhạc**.
-3. **Chọn model và cách lưu**: model, viết lời, sản xuất, số luồng, chế độ lưu, tên task, thư mục lưu.
-4. Bấm **Chạy ngay**. Muốn xếp nhiều đợt thì bấm **Thêm vào hàng chờ** cho từng đợt rồi mới **Chạy ngay**: các task chạy lần lượt.
-5. Bài xong hiện ngay trong danh sách: bấm ▶ để nghe thử, biểu tượng thư mục để mở file trong Explorer / Finder.
+[Xem video hướng dẫn](https://www.youtube.com/watch?v=nittyboAXuk)
 
 ---
 
 ## Tính năng
 
-- **Prompt hàng loạt**: mỗi dòng một prompt, hoặc tách bằng dòng trống để một prompt viết được nhiều dòng (ví dụ JSON). Nhập tệp TXT, CSV (tự nhận dấu `,` / `;`, cột "prompt"), Excel `.xlsx`, hoặc kéo thả tệp vào ô. Bản nháp tự lưu.
-- **Hàng chờ theo task** (như G-Labs Studio): mỗi lần thêm là một task, giữ nguyên model, cài đặt và nơi lưu lúc thêm. Đổi tên, đổi thứ tự, đổi thư mục lưu, xoá task trong **Quản lý hàng chờ**.
-- **Chạy song song trên nhiều tài khoản**: đặt tổng số luồng (1-20) và số luồng mỗi tài khoản (1-12). Tài khoản hết credit, bị giới hạn hay hết phiên thì app tự chuyển sang tài khoản khác.
-- **Dừng không mất credit**: **Dừng** đưa bài đang tạo về hàng chờ; bấm **Chạy ngay** lại thì app nối tiếp đúng bài đã gửi, không tạo lại từ đầu. Đóng app, mở lại hàng chờ vẫn còn.
-- **Model Lyria**: Lyria 4 / Lyria 3.5, viết lời Chuẩn / Pro, sản xuất Chuẩn / Nhanh.
-- **Định dạng**: **M4A** (bản gốc, nhẹ), **MP3** 128-320 kbps (mã hoá ngay trên máy từ bản WAV gốc), **WAV** (không nén). Ảnh bìa lưu kèm.
-- **File dễ tìm**: thư mục riêng cho mỗi task (đặt theo ngày giờ + tên task) hoặc lưu chung một thư mục; file đánh số `1-1`, `1-2`, `2-1`… theo thứ tự prompt.
-- **Theo dõi kết quả**: kiểu Gọn / Chi tiết, lọc Đang chạy / Xong / Lỗi, tìm theo prompt hay tên bài, nghe thử ngay trong app, thử lại bài lỗi bằng một nút. Danh sách hàng nghìn bài vẫn mượt.
-- **Báo khi xong**: thông báo hệ thống (kèm nháy taskbar trên Windows) khi cả hàng chờ chạy xong.
-- **Quản lý tài khoản**: credit từng tài khoản, gói, proxy riêng, bật / tắt, đăng nhập lại tài khoản hết phiên, mở hồ sơ Chrome của tài khoản. Email được che một phần (bấm con mắt để xem).
-- **MCP & REST API**: máy chủ cục bộ có cổng và khoá riêng. Trợ lý AI như Claude Code, Codex, Cursor tạo nhạc qua MCP; n8n, Make.com và đoạn mã của bạn dùng REST API. Tài liệu đầy đủ: [`WEBHOOK_INTEGRATION.vi.md`](WEBHOOK_INTEGRATION.vi.md).
-- **6 ngôn ngữ**: English · Tiếng Việt · 简体中文 · Español · Русский · العربية (viết phải→trái); giao diện sáng / tối.
+Dữ liệu trong ảnh là dữ liệu mẫu.
+
+### Prompt hàng loạt, chạy song song
+
+Mỗi dòng một prompt, hoặc tách bằng dòng trống để một prompt viết được nhiều dòng (JSON). Đặt **tổng luồng** (1-20) và **luồng mỗi tài khoản** (1-12); thanh trên cùng báo đã xong bao nhiêu và còn bao lâu.
+
+<img alt="Flow Music Automation: Prompt hàng loạt, chạy song song" src="docs/screenshots/vi/create.webp" width="760">
+
+### Hàng chờ theo task
+
+Mỗi lần **Thêm vào hàng chờ** là một task giữ nguyên model, cài đặt và nơi lưu lúc thêm. Đổi tên, đổi thứ tự, đổi thư mục, xoá task; các task chạy lần lượt từ trên xuống.
+
+<img alt="Flow Music Automation: Hàng chờ theo task" src="docs/screenshots/vi/queue.webp" width="760">
+
+### Nghe thử &amp; thử lại bài lỗi
+
+Kiểu Gọn cho danh sách dài, kiểu Chi tiết có thanh nghe ngay trong ứng dụng. Lọc Đang chạy / Xong / Lỗi, tìm theo prompt hay tên bài; bài lỗi ghi rõ lý do và chạy lại bằng một nút.
+
+<img alt="Flow Music Automation: Nghe thử &amp; thử lại bài lỗi" src="docs/screenshots/vi/results.webp" width="760">
+
+### Dừng mà không tốn thêm credit
+
+**Dừng** đưa bài đang tạo về hàng chờ; bấm **Chạy ngay** lại thì ứng dụng nối tiếp đúng bài đã gửi, không tạo lại từ đầu. Đóng ứng dụng rồi mở lại, hàng chờ vẫn còn nguyên.
+
+### Nhập prompt từ tệp
+
+Nhận **TXT**, **CSV** (tự nhận dấu phẩy / chấm phẩy và cột "prompt", ô có xuống dòng vẫn là một prompt) và **Excel .xlsx**; kéo thả tệp vào ô cũng được. Tệp lưu bằng bảng mã Windows cũ vẫn đọc đúng chữ có dấu. Bản nháp được tự lưu, đóng ứng dụng cũng không mất.
+
+### Nhiều tài khoản, tự đổi khi lỗi
+
+Credit và gói từng tài khoản trong một bảng. Tài khoản nào hết credit, bị giới hạn hay hết phiên thì bài tự chuyển sang tài khoản khác; tài khoản hết phiên có nút **Đăng nhập lại**. Email được che một phần khi chụp màn hình.
+
+<img alt="Flow Music Automation: Nhiều tài khoản, tự đổi khi lỗi" src="docs/screenshots/vi/accounts.webp" width="760">
+
+### MP3, M4A hay WAV
+
+**M4A** là bản gốc nhẹ (~3 MB/bài), **MP3** 128-320 kbps mã hoá ngay trên máy từ bản WAV gốc, **WAV** không nén (~30 MB/bài). Tệp đánh số `1-1`, `1-2`… theo thứ tự prompt, ảnh bìa lưu kèm.
+
+<img alt="Flow Music Automation: MP3, M4A hay WAV" src="docs/screenshots/vi/settings.webp" width="760">
+
+### 6 ngôn ngữ, sáng &amp; tối
+
+English, Tiếng Việt, 简体中文, Español, Русский và العربية (viết phải→trái), giao diện sáng hoặc tối. Hàng chờ chạy xong thì máy hiện thông báo.
+
+<img alt="Flow Music Automation: 6 ngôn ngữ, sáng &amp; tối" src="docs/screenshots/vi/light.webp" width="760">
 
 ---
 
-## Các trang
+## Các gói
 
-### 🎵 Tạo nhạc
+Một gói duy nhất, theo thời hạn, không tự gia hạn. Gói Flow Music Automation là gói riêng, tách khỏi Plus/Max của G-Labs Studio. Xem giá và thanh toán ngay trong ứng dụng.
 
-![Tạo nhạc](docs/screenshots/vi/create.webp)
-
-Cột trái là prompt và cài đặt, cột phải là kết quả chia theo task. Thanh trên cùng cho biết đã xong bao nhiêu prompt, bao nhiêu đang chạy, còn bao lâu.
-
-| Ô | Ý nghĩa |
+| Gói | Bao gồm |
 |---|---|
-| **Model** | Lyria 4 hoặc Lyria 3.5 |
-| **Viết lời** | Chuẩn, hoặc Pro (viết kỹ hơn nhưng chậm hơn) |
-| **Sản xuất** | Chuẩn, hoặc Nhanh (ra bài sớm hơn) |
-| **Tổng luồng** | Số bài chạy cùng lúc trên toàn bộ tài khoản (1-20) |
-| **Mỗi tài khoản** | Số bài chạy cùng lúc trên một tài khoản (1-12) |
-| **Chờ tối đa** | Số phút chờ mỗi bài; quá hạn thì tự thử tài khoản khác (1-30) |
-| **Chế độ lưu** | Thư mục theo task, hoặc lưu chung một thư mục |
-| **Tên task** | Để trống thì đặt theo ngày giờ |
+| **Gói Flow Music Automation** | Prompt và task không giới hạn · Chạy song song trên nhiều tài khoản · MP3, M4A, WAV kèm ảnh bìa · 1 máy tại một thời điểm |
 
-Nút **Chạy ngay**: có prompt đang nhập thì thành task mới rồi chạy; không có thì chạy tiếp hàng chờ. **Tạm dừng**: bài đang chạy chạy nốt, bài chờ giữ nguyên. **Dừng**: ngắt cả bài đang chạy và đưa về hàng chờ.
+---
 
-### 📋 Hàng chờ
+## Yêu cầu và thông tin
 
-![Hàng chờ](docs/screenshots/vi/queue.webp)
-
-Mỗi dòng là một task với số prompt, cài đặt, trạng thái, tiến độ và thư mục lưu. Task chạy lần lượt từ trên xuống: dùng mũi tên để đổi thứ tự, bút chì để đổi tên, bấm vào chế độ lưu hay thư mục để đổi nơi lưu (chỉ đổi được khi task chưa bắt đầu).
-
-### 🎧 Kết quả
-
-![Kết quả chi tiết](docs/screenshots/vi/results.webp)
-
-Kiểu **Gọn** cho danh sách dài, kiểu **Chi tiết** có thanh nghe đầy đủ và tài khoản đã tạo bài. Bài lỗi ghi rõ lý do (quá thời gian, hết credit, mạng…); **Thử lại N bài lỗi** chạy lại cả loạt. **Dọn** chỉ xoá khỏi danh sách, file nhạc trên đĩa vẫn giữ.
-
-### 👤 Tài khoản
-
-![Tài khoản](docs/screenshots/vi/accounts.webp)
-
-Danh sách tài khoản Flow Music với credit, gói, proxy và lần làm mới gần nhất. Mở thẻ là app tự làm mới tài khoản đã lâu chưa kiểm. Tài khoản hết phiên được đánh dấu đỏ, có nút **Đăng nhập lại** (giữ nguyên proxy). Tài khoản vừa bị Flow Music giới hạn sẽ "nghỉ" vài giây rồi tự dùng lại.
-
-Proxy nhận dạng `host:port`, `user:pass@host:port`, `host:port:user:pass` hoặc `http://` / `socks5://…`.
-
-### 🌐 MCP & REST API
-
-Cho trợ lý AI và phần mềm khác tạo nhạc bằng ứng dụng. Hai cách kết nối dùng chung cổng và khoá:
-
-- **Điều khiển Server**: IP (`127.0.0.1` = chỉ máy này, `0.0.0.0` hoặc IP LAN = máy khác trong mạng gọi được), cổng (mặc định `8799`), URL kèm nút sao chép, **Khởi động** / **Dừng Server**, và **Tự động khởi động server khi mở ứng dụng**.
-- **Khóa API**: **Tạo** đổi khoá mới (khoá cũ hết tác dụng ngay), **Sao chép** để chép khoá.
-- **MCP**: chọn Claude Code, Codex, Cursor, Claude Desktop hoặc trợ lý khác, sao chép câu có sẵn rồi dán vào trợ lý. Trợ lý tự cài, sau đó bạn chỉ cần tả bài hát mình muốn.
-- **REST API**: có sẵn ví dụ cho trợ lý AI, cURL, Python và n8n / Make. Ngoài tạo bài mới còn tải lên được âm thanh hoặc ảnh tham chiếu, kéo dài, phối lại, làm lại một đoạn, cắt, tách lớp nhạc và tạo video.
-- **Lưu trữ kết quả**: nhạc lưu ở thư mục riêng (`<thư mục lưu>/music`), có dung lượng đang dùng, tự xoá tệp cũ hơn 1 / 3 / 7 / 14 / 30 ngày và nút **Dọn dẹp** chỉ đụng tới thư mục con đó.
-- **Nhật ký request**: mọi lượt gọi kèm kết quả.
-
-Tài liệu đầy đủ: [`WEBHOOK_INTEGRATION.vi.md`](WEBHOOK_INTEGRATION.vi.md) ([English](WEBHOOK_INTEGRATION.en.md)).
-
-### ⚙️ Cài đặt
-
-![Cài đặt](docs/screenshots/vi/settings.webp)
-
-Ngôn ngữ, giao diện sáng / tối, thư mục lưu mặc định và định dạng tải:
-
-| Chọn | File | Ghi chú |
-|---|---|---|
-| **M4A** | `.m4a` | Bản AAC gốc Flow Music trả về, nhẹ (~3 MB/bài) |
-| **MP3** | `.mp3` | Mã hoá trên máy từ bản WAV gốc, 128 / 192 / 256 / 320 kbps; mở được ở mọi phần mềm |
-| **WAV** | `.wav` | Bản không nén gốc, chất lượng cao nhất (~30 MB/bài) |
-
-**Lưu trữ kết quả** cho biết nhạc đang chiếm bao nhiêu dung lượng, có thể tự xoá bài cũ hơn N ngày, nút **Dọn dẹp** (chỉ xoá file app đã tạo: thư mục task đặt tên theo ngày giờ và các bài trong lịch sử) và **Xoá cache profile** cho các profile Chrome của tài khoản (không mất đăng nhập).
-
-Bên dưới là thông tin bản quyền: tài khoản, mã khách hàng, ngày hết hạn.
-
-### 🌗 Giao diện sáng &amp; 🌍 ngôn ngữ
-
-![Giao diện sáng](docs/screenshots/vi/light.webp)
-
-![Giao diện phải→trái (العربية)](docs/screenshots/08-rtl-arabic.png)
+| | |
+|---|---|
+| **Hệ điều hành** | Windows 10 / 11 x64 · macOS Apple Silicon · macOS Intel |
+| **Cần cài thêm** | Google Chrome (để đăng nhập tài khoản Flow Music) |
+| **Tài khoản** | Tài khoản của bạn (đăng nhập Google) có gói Flow Music Automation còn hạn, cùng một hoặc nhiều tài khoản Google dùng được flowmusic.app |
+| **Ngôn ngữ** | 6 ngôn ngữ: English, Tiếng Việt, 简体中文, Español, Русский, العربية (viết phải→trái) |
+| **Phiên bản** | [Xem bản mới nhất trên GitHub](https://github.com/duckmartians/Flow-Music-Automation/releases/latest) · ứng dụng tự cập nhật |
+| **Lưu ý khi cài** | Windows: bộ cài đã ký số, nhà phát hành DUCKMARTIANS (nếu SmartScreen vẫn hiện với bản mới, bấm *More info → Run anyway*); macOS chuột phải → *Open* lần đầu. |
 
 ---
 
@@ -197,7 +170,7 @@ Tài khoản Flow Music và hàng chờ chỉ nằm trên máy bạn. Máy chủ
 
 **Bài báo "Chờ tài khoản"**: không còn tài khoản Flow Music nào đang bật và dùng được. Bật tài khoản ở thẻ Tài khoản, hoặc đăng nhập lại tài khoản bị đánh dấu đỏ.
 
-**Bài báo quá thời gian**: Flow Music đang chậm. Tăng **Chờ tối đa**, hoặc giảm số luồng mỗi tài khoản. App đã tự thử tài khoản khác trước khi báo lỗi.
+**Bài báo quá thời gian**: Flow Music đang chậm. Tăng **Chờ tối đa**, hoặc giảm số luồng mỗi tài khoản. Ứng dụng đã tự thử tài khoản khác trước khi báo lỗi.
 
 **Đăng nhập tài khoản không mở được Chrome**: cài [Google Chrome](https://www.google.com/chrome/) rồi thử lại.
 
@@ -205,11 +178,11 @@ Tài khoản Flow Music và hàng chờ chỉ nằm trên máy bạn. Máy chủ
 
 **Bấm Chạy ngay thì hiện màn mua gói**: gói hết hạn, hoặc tài khoản vừa đăng nhập ở máy khác. Xem ngày hết hạn và gia hạn.
 
-**Gọi webhook bị trả `LICENSE_REQUIRED`**: mở app và đăng nhập tài khoản có gói còn hạn; `/api/health` vẫn trả lời khi chưa có gói.
+**Gọi webhook bị trả `LICENSE_REQUIRED`**: mở ứng dụng và đăng nhập tài khoản có gói còn hạn; `/api/health` vẫn trả lời khi chưa có gói.
 
 **Windows hiện bảng "Windows protected your PC"** - bộ cài đã ký số DUCKMARTIANS, nhưng SmartScreen vẫn có thể cảnh báo với bản vừa phát hành. Kiểm tra nhà phát hành là DUCKMARTIANS rồi bấm **More info → Run anyway**.
 
-**macOS báo app bị hỏng / không mở được**: app không ký bằng Apple Developer ID. Lần đầu hãy chuột phải → **Open**, hoặc chạy `xattr -dr com.apple.quarantine "/Applications/Flow Music Automation.app"`.
+**macOS báo app bị hỏng / không mở được**: ứng dụng không ký bằng Apple Developer ID. Lần đầu hãy chuột phải → **Open**, hoặc chạy `xattr -dr com.apple.quarantine "/Applications/Flow Music Automation.app"`.
 
 **Cập nhật không cài được**: tải bản mới nhất thủ công ở [Releases](https://github.com/duckmartians/Flow-Music-Automation/releases/latest).
 
@@ -218,3 +191,60 @@ Hỗ trợ: Telegram [@duckmartians](https://t.me/duckmartians) · [duckspace.ne
 ---
 
 <sub>Flow Music Automation là công cụ độc lập, không liên kết hay được Google bảo trợ. "Flow Music" và "Lyria" là thương hiệu của chủ sở hữu. Bạn chịu trách nhiệm tuân thủ điều khoản của Flow Music và quyền sử dụng nhạc tạo ra.</sub>
+
+---
+
+## Câu hỏi thường gặp
+
+**Credit tạo nhạc lấy từ đâu?**<br>
+Từ chính các tài khoản Flow Music bạn thêm vào ứng dụng. Gói Flow Music Automation chỉ mở khoá ứng dụng, không kèm credit.
+
+**Mỗi prompt ra mấy bài?**<br>
+Một hoặc hai bản nhạc, như khi tạo trên flowmusic.app. Flow Music tự quyết theo từng prompt.
+
+**Đang chạy mà bấm Dừng có mất credit không?**<br>
+Không tốn thêm: bài đã gửi được giữ lại, bấm Chạy ngay thì ứng dụng nối tiếp và tải bài về, không tạo lại từ đầu.
+
+**Nhập prompt từ Excel được không?**<br>
+Được: TXT, CSV (dấu phẩy hoặc chấm phẩy, tự nhận cột "prompt") và Excel `.xlsx` (cột A). Kéo thả tệp vào ô cũng được.
+
+**Có bản dùng thử miễn phí không?**<br>
+Không - ứng dụng cần gói còn hạn; chưa có gói thì ứng dụng mở màn mua. Bạn có thể mua gói 1 tháng để dùng thử.
+
+**Dùng được mấy máy?**<br>
+Một máy tại một thời điểm - đăng nhập trên máy khác thì máy cũ tự đăng xuất.
+
+**Nhạc và dữ liệu nằm ở đâu?**<br>
+Nhạc ở `Music/Flow Music Automation` (đổi được). Tài khoản Flow Music, hàng chờ và cài đặt nằm trên máy bạn. Máy chủ bản quyền chỉ dùng để kiểm tra gói - xem [Chính sách quyền riêng tư](https://duckspace.net/privacy.html#vi).
+
+**macOS báo ứng dụng hỏng / không mở được?**<br>
+Ứng dụng chưa ký với Apple. Lần đầu chuột phải → *Open*, hoặc chạy `xattr -dr com.apple.quarantine "/Applications/Flow Music Automation.app"`.
+
+**Xem giá và thanh toán ở đâu?**<br>
+Xem giá và mua ngay trong ứng dụng. Ô xanh trên thanh tiêu đề hiện ngày hết hạn gói.
+
+**Có hoàn tiền không?**<br>
+Có, trong 24 giờ đầu tiên sau khi thanh toán. Chi tiết ở [Chính sách hoàn tiền](https://duckspace.net/refunds.html#vi).
+
+---
+
+## Tài liệu
+
+- [Hướng dẫn chi tiết](docs/GUIDE.vi.md): từng trang, từng tuỳ chọn và mẹo dùng
+- [Tài liệu MCP và REST API](WEBHOOK_INTEGRATION.vi.md)
+
+---
+
+## Công cụ khác
+
+- [Suno Downloader](https://duckspace.net/suno-downloader/)
+- [G-Labs Music Forge](https://duckspace.net/music-forge/)
+- [G-Labs Studio](https://duckspace.net/g-labs-studio/)
+- [G-Labs Voice Studio](https://duckspace.net/voice-studio/)
+- [Xem mọi ứng dụng](https://duckspace.net/apps/)
+
+---
+
+<p align="center"><a href="https://duckspace.net/">duckspace.net</a> · <a href="https://www.youtube.com/@duckmartians">YouTube</a> · <a href="https://t.me/+eXFkN4vi1Tg3Zjg9">Telegram</a></p>
+
+<sub>Flow Music Automation là công cụ độc lập, không liên kết và không được Google tài trợ hoặc xác nhận. "Flow Music" và "Lyria" là thương hiệu của chủ sở hữu. Bạn chịu trách nhiệm tuân thủ điều khoản của Flow Music và quyền sử dụng nhạc tạo ra.</sub>
